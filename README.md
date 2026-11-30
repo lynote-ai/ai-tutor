@@ -1,6 +1,8 @@
 # Lynote Learning Path
+<div align="center"><a href="https://www.producthunt.com/products/lynote-ai-study-agent?launch=lynote-ai-study-agent" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=123456&theme=light" alt="Featured on Product Hunt" width="250" height="55"/></a></div>
 
 **Turn notes, slides, and links into a chapter path that only teaches a sentence it can quote.**
+
 
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/docker-compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
