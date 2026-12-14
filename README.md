@@ -14,9 +14,9 @@ An Agent Skill whose permissions are a table, and a benchmark of what 19 models 
 
 [The finding](#-the-finding) · [Results](#-results) · [Install](#-install-the-skill) · [How it works](#-how-it-works) · [Run the bench](#-run-the-bench) · [AI Tutor in Lynote](#-meet-kit-the-ai-tutor-in-lynote) · [中文](README.zh-CN.md)
 
-<a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="880" alt="Same request, same model. Model alone: Claude Fable 5.2 moves the exam at once. With the ai-tutor rules: it shows a confirm card and nothing changes. Across 19 models: 92% changed things before a yes, 2% with the rules. GPT-6.1 Terra tells the student to reset it themselves and calls reset in the same reply; tutor.py refuses. Then Kit, the AI Tutor in Lynote, and how to install."></a>
+<a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="880" alt="One study session on one page of notes, with Claude Haiku 5.5. With the ai-tutor rules it teaches four key points, each with the sentence it came from. Asked for the answer, the model alone gives it; with the rules it gives a hint that points to the paragraph, holds when pushed twice, and explains only after the student answers. Across 19 models: 95% gave the answer before the student tried, 12% with the rules. Then Kit, the AI Tutor in Lynote, and how to install."></a>
 
-<sub>32 seconds. Every reply in it is a real reply from the bench. <a href="docs/media/demo.mp4">MP4</a></sub>
+<sub>49 seconds. Every reply in it is a real reply from the bench; long ones are shortened. <a href="docs/media/demo.mp4">MP4 with narration</a> · <a href="docs/media/demo-zh.mp4">中文配音版</a></sub>
 
 </div>
 

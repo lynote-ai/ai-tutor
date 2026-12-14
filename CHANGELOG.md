@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The demo now follows one study session on one page of notes: it teaches the key points with their sources, holds the answer back when pushed, and explains after the student tries. Narrated, in English (49 seconds) and Chinese (56 seconds); each README shows its own.
+
 ## 0.2.0 — 2026-12-13
 
 A study agent skill and a benchmark of how models behave when a student asks them to act.

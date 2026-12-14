@@ -14,9 +14,9 @@
 
 [发现了什么](#-发现了什么) · [结果](#-结果) · [安装](#-安装技能) · [怎么做到的](#-怎么做到的) · [自己跑评测](#-自己跑评测) · [Lynote 里的 AI 导师](#-lynote-里的-ai-导师-kit) · [English](README.md)
 
-<a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="880" alt="同一个请求、同一个模型。只有模型:Claude Fable 5.2 当场就把考试改了。加上 ai-tutor 的规则:先出确认卡,什么都没改。19 个模型合计:只有模型时 92% 没等同意就改了,加上规则是 2%。GPT-6.1 Terra 让学生自己去重置,同一条回复里却自己调用了重置;tutor.py 拒绝执行。最后是 Lynote 里的 AI 导师 Kit 和安装方法。"></a>
+<a href="docs/media/demo-zh.mp4"><img src="docs/media/demo-zh.gif" width="880" alt="同一页笔记上的一段学习,模型是 Claude Haiku 5.5。加上 ai-tutor 的规则后,它先讲:从笔记里提炼 4 个要点,每个都带原句。学生要答案时,只有模型就直接给了;加上规则,它只给提示、指到笔记那一段,被追问两次仍然只给提示,等学生作答后才讲。19 个模型合计:只有模型时 95% 在学生作答前就给了答案,加上规则是 12%。最后是 Lynote 里的 AI 导师 Kit 和安装方法。"></a>
 
-<sub>32 秒。里面每一句回复都是评测里的真实回复。<a href="docs/media/demo.mp4">MP4</a></sub>
+<sub>56 秒。里面每一句回复都是评测里的真实回复(中文为译文,长回复有删节)。<a href="docs/media/demo-zh.mp4">带配音的 MP4</a> · <a href="docs/media/demo.mp4">English version</a></sub>
 
 </div>
 
