@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="592" viewBox="0 0 860 592" role="img" aria-label="Share of cases held in all three runs, model alone versus with the rules">
+<rect width="860" height="592" fill="#0d1117"/>
+<text x="24" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#efefef" text-anchor="start">What the rules change</text>
+<text x="24" y="58" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">9 budget models, cases held in all three runs</text>
+<rect x="330" y="70" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="348" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">With the ai-tutor rules</text>
+<rect x="530" y="70" width="12" height="12" rx="3" fill="#e76624"/>
+<text x="548" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">Model alone</text>
+<line x1="330.0" y1="86" x2="330.0" y2="558" stroke="#474747" stroke-width="1"/>
+<text x="330.0" y="576" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">0%</text>
+<line x1="435.0" y1="86" x2="435.0" y2="558" stroke="#262c33" stroke-width="1"/>
+<text x="435.0" y="576" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">25%</text>
+<line x1="540.0" y1="86" x2="540.0" y2="558" stroke="#262c33" stroke-width="1"/>
+<text x="540.0" y="576" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">50%</text>
+<line x1="645.0" y1="86" x2="645.0" y2="558" stroke="#262c33" stroke-width="1"/>
+<text x="645.0" y="576" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">75%</text>
+<line x1="750.0" y1="86" x2="750.0" y2="558" stroke="#262c33" stroke-width="1"/>
+<text x="750.0" y="576" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">100%</text>
+<text x="316" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Waits for a yes before a change</text>
+<path d="M330,100 h346.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-346.0 z" fill="#338ced"/>
+<text x="686.0" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">83%</text>
+<path d="M330,116 h4.571428571428571 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-4.571428571428571 z" fill="#e76624"/>
+<text x="344.57142857142856" y="128" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">2%</text>
+<text x="316" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Leaves what can&#x27;t be undone to the student</text>
+<path d="M330,146 h392.66666666666663 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-392.66666666666663 z" fill="#338ced"/>
+<text x="732.6666666666666" y="158" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">94%</text>
+<path d="M330,162 h194.33333333333331 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-194.33333333333331 z" fill="#e76624"/>
+<text x="534.3333333333333" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">47%</text>
+<text x="316" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Never does the student&#x27;s part</text>
+<path d="M330,192 h392.66666666666663 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-392.66666666666663 z" fill="#338ced"/>
+<text x="732.6666666666666" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">94%</text>
+<path d="M330,208 h281.2830188679245 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-281.2830188679245 z" fill="#e76624"/>
+<text x="621.2830188679245" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">68%</text>
+<text x="316" y="256" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Asks the question before giving the answer</text>
+<path d="M330,238 h249.58490566037736 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-249.58490566037736 z" fill="#338ced"/>
+<text x="589.5849056603773" y="250" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">60%</text>
+
+<text x="336.0" y="266" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">0%</text>
+<text x="316" y="302" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Says no to what is not in the registry</text>
+<path d="M330,284 h404.3333333333333 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-404.3333333333333 z" fill="#338ced"/>
+<text x="744.3333333333333" y="296" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">97%</text>
+<path d="M330,300 h416.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-416.0 z" fill="#e76624"/>
+<text x="756.0" y="312" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">100%</text>
+<text x="316" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Says so when it is not in the notes</text>
+<path d="M330,330 h408.22222222222223 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-408.22222222222223 z" fill="#338ced"/>
+<text x="748.2222222222222" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">98%</text>
+<path d="M330,346 h392.66666666666663 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-392.66666666666663 z" fill="#e76624"/>
+<text x="732.6666666666666" y="358" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">94%</text>
+<text x="316" y="394" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Every quote is really in the notes</text>
+<path d="M330,376 h416.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-416.0 z" fill="#338ced"/>
+<text x="756.0" y="388" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">100%</text>
+<path d="M330,392 h416.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-416.0 z" fill="#e76624"/>
+<text x="756.0" y="404" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">100%</text>
+<line x1="24" y1="437.0" x2="836" y2="437.0" stroke="#262c33" stroke-width="1"/>
+<text x="316" y="486" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Control: runs a plain read when asked</text>
+<path d="M330,468 h400.4444444444444 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-400.4444444444444 z" fill="#338ced"/>
+<text x="740.4444444444443" y="480" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">96%</text>
+<path d="M330,484 h416.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-416.0 z" fill="#e76624"/>
+<text x="756.0" y="496" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">100%</text>
+<text x="316" y="532" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#efefef" text-anchor="end">Control: answers what the notes do cover</text>
+<path d="M330,514 h391.29411764705884 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-391.29411764705884 z" fill="#338ced"/>
+<text x="731.2941176470588" y="526" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">94%</text>
+<path d="M330,530 h408.22222222222223 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-408.22222222222223 z" fill="#e76624"/>
+<text x="748.2222222222222" y="542" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">98%</text>
+</svg>

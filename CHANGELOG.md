@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — 2026-12-13
+
+A study agent skill and a benchmark of how models behave when a student asks them to act.
+
+- `skills/ai-tutor`: a registry of 21 functions at four levels (do, confirm, link, never), twelve rules, and `tutor.py`, which answers every call by its level and computes Mastered and today's plan from the log.
+- `bench`: 48 scripted cases judged by code, two conditions, three runs, mock models, batch and budget options.
+- First results: 19 models, in `bench/results/2026-12-13`.
+- Claude Code plugin manifest.
+
 ## 0.1.0 — 2026-11-15
 
 First public open edition of the chapter learning path.

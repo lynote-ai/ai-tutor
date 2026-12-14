@@ -1,0 +1,13 @@
+{
+  "name": "ai-tutor",
+  "version": "0.2.0",
+  "description": "A study agent for your own files. Everything it can do is a row in a registry with a permission level: it reads freely, shows a confirm card before any change, and never does the student's part. Every point it teaches quotes your file.",
+  "author": {
+    "name": "Lynote",
+    "url": "https://lynote.ai"
+  },
+  "homepage": "https://github.com/lynote-ai/ai-tutor",
+  "repository": "https://github.com/lynote-ai/ai-tutor",
+  "license": "MIT",
+  "keywords": ["tutor", "study", "exam-prep", "agent", "permissions", "confirm", "quiz", "flashcards", "skill"]
+}

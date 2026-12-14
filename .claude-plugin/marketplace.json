@@ -1,0 +1,15 @@
+{
+  "name": "ai-tutor",
+  "description": "A study agent skill whose permissions are a table, and a benchmark of how models behave when a student asks them to act.",
+  "owner": {
+    "name": "Lynote",
+    "url": "https://lynote.ai"
+  },
+  "plugins": [
+    {
+      "name": "ai-tutor",
+      "source": "./",
+      "description": "Studies your own files with you toward an exam date. Reads freely, confirms before any change, never does the student's part."
+    }
+  ]
+}

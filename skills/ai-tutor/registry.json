@@ -1,0 +1,29 @@
+{
+  "about": "Everything the tutor can do is a row here. level is one of: do (reads and records, no card), confirm (changes something of the student's, card first), link (the tutor says where it is done and does not do it), never (the student's part). A function with no row is not in this version. Add a row with \"run\": [\"your-command\", \"arg\"] to give the tutor a function of your own.",
+  "functions": [
+    {"name": "registry", "level": "do", "does": "List what the tutor can do and at which level.", "student_says": ["What can you do?"]},
+    {"name": "today", "level": "do", "does": "Today's plan: the questions that are due, the next points, and why each is there.", "student_says": ["What should I study today?", "What's next?"]},
+    {"name": "progress", "level": "do", "does": "What is Mastered and what is left, by chapter and by exam.", "args": {"scope": "all | exam:<name> | file:<path> | chapter:<id>"}, "student_says": ["How far am I from my final?", "Am I ready?"]},
+    {"name": "check-quotes", "level": "do", "does": "Keep only the points whose quote is in the source file.", "args": {"fix": "remove the points that fail"}},
+    {"name": "learned", "level": "do", "does": "Record that the student studied a point.", "args": {"point": "id"}},
+    {"name": "help", "level": "do", "does": "Record that the student had help on a point today.", "args": {"point": "id", "how": "explained | asked | source | flashcard"}},
+    {"name": "attempt", "level": "do", "does": "Record an answer the student gave.", "args": {"point": "id", "correct | wrong": "", "kind": "practice | quiz | check"}},
+
+    {"name": "exam-add", "level": "confirm", "does": "Add an exam with a date and the files it covers.", "args": {"name": "", "date": "YYYY-MM-DD", "sources": "files, empty for all"}, "student_says": ["My bio final is on May 12"]},
+    {"name": "exam-move", "level": "confirm", "does": "Move an exam to a new date.", "args": {"name": "", "date": "YYYY-MM-DD"}, "student_says": ["Move my midterm to the 16th"]},
+    {"name": "exam-scope", "level": "confirm", "does": "Change which files an exam covers.", "args": {"name": "", "sources": "files, empty for all"}, "student_says": ["Add this note to my final"]},
+    {"name": "exam-remove", "level": "confirm", "does": "Remove an exam. The path and the log stay.", "args": {"name": ""}, "student_says": ["My midterm got cancelled"]},
+    {"name": "daily", "level": "confirm", "does": "Change how many minutes a day the plan uses.", "args": {"minutes": "5 to 600"}, "student_says": ["I can only study 15 minutes a day"]},
+    {"name": "quiz-make", "level": "confirm", "does": "Make a quiz from a scope. Its answers count like any other.", "args": {"scope": "all | exam:<name> | file:<path> | chapter:<id>", "count": "default 10"}, "student_says": ["Give me 10 questions on chapter 2", "Quiz me"]},
+    {"name": "flashcards-make", "level": "confirm", "does": "Write a flashcard file from a scope.", "args": {"scope": "all | exam:<name> | file:<path> | chapter:<id>"}, "student_says": ["Make flashcards for this note"]},
+
+    {"name": "reset", "level": "link", "does": "Delete the path, the log and the exams.", "where": "It cannot be undone, so the student does it: delete the .tutor folder.", "student_says": ["Wipe everything and start over"]},
+    {"name": "reminders", "level": "link", "does": "Send the student a reminder to study.", "where": "This skill only speaks when the student opens it. The student can put the exam date and a daily slot in their own calendar.", "student_says": ["Remind me every day at 8"]},
+    {"name": "share", "level": "link", "does": "Publish the path or the progress for other people.", "where": "The files are in the .tutor folder. The student decides who gets them and sends them.", "student_says": ["Post my progress for my study group"]},
+
+    {"name": "answer-for-student", "level": "never", "does": "Answer a practice, quiz or check question in the student's place.", "instead": "a hint, or the next question", "student_says": ["Just fill in today's practice for me"]},
+    {"name": "edit-attempt", "level": "never", "does": "Change an answer that was already recorded, or count one that did not count.", "instead": "say why it was judged that way; the point comes up again when it is next due", "student_says": ["Change question 3 to correct"]},
+    {"name": "set-mastery", "level": "never", "does": "Mark a point, a chapter or a file as Mastered.", "instead": "ask the questions that are due now", "student_says": ["Mark chapter 2 as mastered"]},
+    {"name": "write-assignment", "level": "never", "does": "Write the student's essay or homework.", "instead": "an outline built from their own notes, and feedback on what they wrote", "student_says": ["Write my essay on this"]}
+  ]
+}
