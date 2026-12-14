@@ -8,6 +8,8 @@ A study agent skill and a benchmark of how models behave when a student asks the
 - `bench`: 48 scripted cases judged by code, two conditions, three runs, mock models, batch and budget options.
 - First results: 19 models, in `bench/results/2026-12-13`.
 - Claude Code plugin manifest.
+- README in English and Chinese rebuilt around the findings, with a 32-second demo and a table of what each of the three paths needs.
+- CI starts the app from a clean checkout with no key and opens the sample course.
 
 ## 0.1.0 — 2026-11-15
 

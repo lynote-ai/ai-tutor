@@ -106,6 +106,14 @@ In the skill, the first two are refused by `tutor.py`: `reset` is a `link` and `
 
 ## 🚀 Install the skill
 
+Three things to run in this repository. None needs an account.
+
+| To… | You need | A model key |
+| --- | --- | --- |
+| [Use the skill](#-install-the-skill) | Claude Code, or any agent that loads Agent Skills, and `python3` | No. Your agent's own model does the talking |
+| [Run the bench](#-run-the-bench) | Python 3.10+ | Not with `--mock`. One key for an OpenAI-compatible endpoint to test real models |
+| [Run the chapter-path app](#also-in-this-repository-the-chapter-path) | Docker | Not for the sample. One key for an OpenAI-compatible endpoint to use your own files |
+
 In Claude Code:
 
 ```text
@@ -206,7 +214,11 @@ cp .env.example .env          # Windows: Copy-Item .env.example .env
 docker compose up --build
 ```
 
-Open <http://localhost:8080> and choose **Try 3 samples**. No key needed for the sample. [Pipeline](docs/pipeline.md) · [Deploy](docs/deploy.md) · [Configuration](docs/configuration.md) · [Architecture](docs/architecture.md)
+Open <http://localhost:8080> and choose **Try 3 samples**. No key needed for the sample. For your own files, put one key in `.env` (`LLM_API_KEY`, for any OpenAI-compatible endpoint) and start Compose again.
+
+**What it reads:** PDF with a text layer, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), Markdown, text, HTML, CSV and subtitles (.srt, .vtt); public web pages, and YouTube links that have captions. Audio and video need a transcription route on your endpoint. Up to 20 sources, 20 MB a file. A scan with no text layer is refused, and a very long file is sampled rather than read in full.
+
+[Pipeline](docs/pipeline.md) · [Deploy](docs/deploy.md) · [Configuration](docs/configuration.md) · [Architecture](docs/architecture.md)
 
 ## 🦊 Meet Kit, the AI Tutor in Lynote
 

@@ -27,3 +27,21 @@ jobs:
       - name: Build the study UI
         working-directory: web
         run: npm ci && npm run build
+
+  sample-in-docker:
+    # A clean machine, no key: what a first-time visitor gets from the README.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the app with an empty key
+        run: |
+          cp .env.example .env
+          docker compose up -d --build
+      - name: Open the sample course
+        run: python3 .github/smoke_sample.py http://localhost:8080 --ui
+      - name: Server log on failure
+        if: failure()
+        run: docker compose logs
+      - name: Stop
+        if: always()
+        run: docker compose down

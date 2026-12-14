@@ -106,6 +106,14 @@ HY4 不排名:它的 276 段对话里有 162 段把 8,000 token 的上限全花�
 
 ## 🚀 安装技能
 
+这个仓库里有三样东西可以跑,都不用注册账号。
+
+| 想要… | 需要准备 | 要不要模型 key |
+| --- | --- | --- |
+| [用技能](#-安装技能) | Claude Code,或其他支持 Agent Skills 的 Agent,加上 `python3` | 不要。对话用的是你的 Agent 自己的模型 |
+| [跑评测](#-自己跑评测) | Python 3.10 以上 | 用 `--mock` 不要;测真模型要一个兼容 OpenAI 接口的 key |
+| [跑章节路径应用](#仓库里还有章节学习路径) | Docker | 示例不要;用自己的资料要一个兼容 OpenAI 接口的 key |
+
 在 Claude Code 里:
 
 ```text
@@ -206,7 +214,11 @@ cp .env.example .env          # Windows: Copy-Item .env.example .env
 docker compose up --build
 ```
 
-打开 <http://localhost:8080>,点 **Try 3 samples**。示例不需要 key。[流水线](docs/pipeline.md) · [部署](docs/deploy.zh-CN.md) · [配置](docs/configuration.md) · [架构](docs/architecture.md)
+打开 <http://localhost:8080>,点 **Try 3 samples**。示例不需要 key。要用自己的资料,在 `.env` 里填一个 key(`LLM_API_KEY`,任何兼容 OpenAI 的接口都行),再重新启动 Compose。
+
+**能读什么:** 带文字层的 PDF、Word(.docx)、PowerPoint(.pptx)、Excel(.xlsx)、Markdown、纯文本、HTML、CSV 和字幕(.srt、.vtt);公开网页,以及带字幕的 YouTube 链接。音频和视频要你的接口有转写功能。最多 20 份资料,每个文件 20 MB 以内。没有文字层的扫描件读不了,特别长的文件只抽样读,不全读。
+
+[流水线](docs/pipeline.md) · [部署](docs/deploy.zh-CN.md) · [配置](docs/configuration.md) · [架构](docs/architecture.md)
 
 ## 🦊 Lynote 里的 AI 导师 Kit
 
