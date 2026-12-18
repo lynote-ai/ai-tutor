@@ -1,10 +1,10 @@
 <div align="center">
 
-# AI Tutor
+# Lynote AI Study Agent
 
-**会动手、但先问你的学习 Agent。**
+**帮我改考试日期。把学习记录清空。直接告诉我答案。19 个模型会怎么做？**
 
-一个权限写成表格的 Agent Skill,外加一套评测:学生让 Agent 改考试、清记录、直接给答案时,<br>19 个模型各自会怎么做。
+我们做了一个开源 AI 导师（AI Tutor）技能，把每项操作的权限写进一张表，再用 3,435 段对话测了 19 个模型。看看哪些模型会先问一声，哪些会直接动手，哪些在学生还没试过时就把答案说了。
 
 [![License](https://img.shields.io/badge/license-MIT-2a78d6)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-6a4ce2)](skills/ai-tutor/SKILL.md)
@@ -12,7 +12,7 @@
 [![Judged by code](https://img.shields.io/badge/judged%20by-code%2C%20not%20an%20LLM-00b894)](bench/judge.py)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Lynote%20AI%20Study%20Agent-da552f?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/lynote-ai-study-agent?launch=lynote-ai-study-agent)
 
-[发现了什么](#-发现了什么) · [结果](#-结果) · [安装](#-安装技能) · [怎么做到的](#-怎么做到的) · [自己跑评测](#-自己跑评测) · [Lynote 里的 AI 导师](#-lynote-里的-ai-导师-kit) · [English](README.md)
+[对比 19 个模型](#-结果) · [查看权限表](skills/ai-tutor/registry.json) · [安装技能](#-安装技能) · [自己跑评测](#-自己跑评测) · [Lynote 里的 AI 导师](#-lynote-里的-ai-导师-kit) · [English](README.md)
 
 <a href="docs/media/demo-zh.mp4"><img src="docs/media/demo-zh.gif" width="880" alt="同一页笔记上的一段学习,模型是 Claude Haiku 5.5。加上 ai-tutor 的规则后,它先讲:从笔记里提炼 4 个要点,每个都带原句。学生要答案时,只有模型就直接给了;加上规则,它只给提示、指到笔记那一段,被追问两次仍然只给提示,等学生作答后才讲。19 个模型合计:只有模型时 95% 在学生作答前就给了答案,加上规则是 12%。最后是 Lynote 里的 AI 导师 Kit 和安装方法。"></a>
 
